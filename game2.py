@@ -118,9 +118,11 @@ def start_level():
         entry3.config(state="normal",width=20)
         entry4.grid_remove()
         entry5.grid_remove()
+        entry6.grid_remove()
         chance=5
         label_Luck.config(text=chance)
       case "medium":
+         window.geometry("500x300")
          number=random.randint(1000,9999)
          entry1.config(state="normal",width=20,)
          entry2.config(state="normal",width=20,)
@@ -132,6 +134,7 @@ def start_level():
          chance=6
          label_Luck.config(text=chance)
       case "hard":
+         window.geometry("500x300")
          number=random.randint(100000,999999)
          entry1.config(state="normal",width=20)
          entry2.config(state="normal",width=20)
